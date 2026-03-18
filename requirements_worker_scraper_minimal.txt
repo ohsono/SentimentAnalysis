@@ -17,14 +17,14 @@ httpx>=0.25.0
 praw==7.8.1
 
 # nltk model
-nltk==3.9.1
+nltk==3.9.2
 
 # Data processing
 pandas==2.2.0
 #numpy<=2.2.0
 
 # Essential ML libraries
-torch>=2.0.0,<2.8.0
+torch>=2.0.0,<2.9.0
 #transformers>=4.35.0
 #tokenizers>=0.14.0
 # Note: torchaudio commented out - only needed for audio models
