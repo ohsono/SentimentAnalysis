@@ -10,8 +10,8 @@ python-multipart==0.0.18
 pydantic==2.7.0
 
 # Machine Learning and NLP
-torch>=2.0.0,<2.8.0
-transformers==4.50.0
+torch>=2.0.0,<2.9.0
+transformers==4.53.0
 tokenizers==0.21.0
 huggingface-hub==0.32.0
 safetensors==0.5.0
@@ -36,7 +36,7 @@ click==8.1.7
 
 # Text processing
 scipy>=1.15.0
-scikit-learn==1.5.1
+scikit-learn==1.6.1
 
 # Development and testing (optional)
 pytest==7.4.3
