@@ -24,7 +24,7 @@ pandas==2.2.0
 #numpy<=2.2.0
 
 # Essential ML libraries
-torch>=2.0.0,<2.8.0
+torch>=2.0.0,<2.9.0
 #transformers>=4.35.0
 #tokenizers>=0.14.0
 # Note: torchaudio commented out - only needed for audio models
